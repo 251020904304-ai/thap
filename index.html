@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giao diện Báo điện tử</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Thanh Menu Header -->
+    <nav class="main-menu">
+        <div class="container menu-container">
+            <!-- Đã bỏ chữ LOGO, giữ lại thẻ a class="logo" để sau này bạn có thể chèn ảnh logo vào -->
+            <a href="#" class="logo"></a>
+            <ul class="nav-links">
+                <li><a href="#">Trang chủ</a></li>
+                <li><a href="#">Thời sự</a></li>
+                <li><a href="#">Kinh doanh</a></li>
+                <li><a href="#">Thể thao</a></li>
+                <li><a href="#">Thế giới</a></li>
+                <li><a href="#">Giải trí</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Nội dung chính -->
+    <main class="container">
+        
+        <!-- PHẦN TRÊN: TIN NỔI BẬT -->
+        <section class="news-grid top-section">
+            <!-- Cột trái: 2 tin nhỏ -->
+            <div class="col border-right">
+                <article class="news-item small">
+                    <img src="https://via.placeholder.com/300x180" alt="Thumbnail">
+                    <h4>Mặt cỏ sân Mỹ Đình xanh mướt...</h4>
+                </article>
+                <article class="news-item small">
+                    <img src="https://via.placeholder.com/300x180" alt="Thumbnail">
+                    <h4>Biển Đông khả năng sắp đón bão...</h4>
+                </article>
+            </div>
+
+            <!-- Cột giữa: Tin tiêu điểm -->
+            <div class="col border-right">
+                <article class="news-item featured">
+                    <img src="https://via.placeholder.com/600x350" alt="Thumbnail">
+                    <h2>Bộ Nội vụ đề xuất tăng lương tối thiểu 7,8%, cao hơn mức sống tối thiểu</h2>
+                    <p>Trong dự thảo nghị định đang được lấy ý kiến, Bộ Nội vụ đề xuất điều chỉnh mức lương tối thiểu tăng 7,8%...</p>
+                </article>
+            </div>
+
+            <!-- Cột phải: Tin vắn & Infographic -->
+            <div class="col">
+                <article class="news-item flex-row">
+                    <div class="text">
+                        <span class="tag">Infographic</span>
+                        <h4>Chân dung Quyền Bộ trưởng Bộ Nội vụ...</h4>
+                    </div>
+                    <img src="https://via.placeholder.com/100x70" alt="Thumbnail">
+                </article>
+                <article class="news-item flex-row">
+                    <div class="text">
+                        <span class="tag">News</span>
+                        <h4>Vụ cháy xe 7 người chết ở Đồng Nai...</h4>
+                    </div>
+                    <img src="https://via.placeholder.com/100x70" alt="Thumbnail">
+                </article>
+            </div>
+        </section>
+
+        <hr class="divider">
+
+        <!-- PHẦN DƯỚI: DANH SÁCH TIN & WIDGET -->
+        <section class="news-grid bottom-section">
+            <!-- Cột trái: Góc Video/Ảnh -->
+            <div class="col border-right">
+                <!-- Đã xóa thẻ <h3> chứa chữ ĐT360 -->
+                <div class="video-grid">
+                    <img src="https://via.placeholder.com/150x200" alt="Video">
+                    <img src="https://via.placeholder.com/150x200" alt="Video">
+                </div>
+                <article class="news-item small">
+                    <img src="https://via.placeholder.com/300x180" alt="Thumbnail">
+                    <h4>"Giám đốc bị mạo danh" hoảng loạn vì những rủi ro...</h4>
+                </article>
+            </div>
+
+            <!-- Cột giữa: Danh sách tin dọc -->
+            <div class="col border-right">
+                <article class="news-item flex-row-large">
+                    <img src="https://via.placeholder.com/200x120" alt="Thumbnail">
+                    <h4>Trách nhiệm pháp lý của tài xế vụ cháy xe khách 7 người chết ở Đồng Nai</h4>
+                </article>
+                <article class="news-item flex-row-large">
+                    <img src="https://via.placeholder.com/200x120" alt="Thumbnail">
+                    <h4>Ông Trump tuyên bố "chưa xong việc", Mỹ không kích Iran 11 đêm liên tiếp</h4>
+                </article>
+                <article class="news-item flex-row-large">
+                    <img src="https://via.placeholder.com/200x120" alt="Thumbnail">
+                    <h4>Tuyển thủ Việt Nam gặp sự cố bất ngờ ngay trước AFF Cup 2028</h4>
+                </article>
+            </div>
+
+            <!-- Cột phải: Các Box Thông tin / Quảng cáo -->
+            <div class="col">
+                <div class="widget">
+                    <h4 class="widget-title">Nội vụ và Chính sách</h4>
+                    <ul class="widget-list">
+                        <li>
+                            <img src="https://via.placeholder.com/80x50" alt="Thumb">
+                            <p>60 năm, 12.900 hài cốt hồi hương...</p>
+                        </li>
+                        <li>
+                            <img src="https://via.placeholder.com/80x50" alt="Thumb">
+                            <p>Phép thử năng lực quản lý siêu đô thị...</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="widget gold-price">
+                    <h4 class="widget-title">Giá vàng hôm nay</h4>
+                    <p>Nhẫn Tròn ép vỉ (Kim Gia Bảo) 24K</p>
+                    <div class="price-box">
+                        <div>Mục vào <br> <strong>14.350.000</strong></div>
+                        <div>Bán ra <br> <strong>14.700.000</strong></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
